@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M485B/M485B.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M485B-25V-Power-Supply/PINOUTS/M485B.rto144.json",
   "Modules/POWER/M485B/MANUALS/1982 - M485B - 25V power Supply.pdf",
   "Modules/POWER/M485B/SCHEMATICS/1978 - M485B - 1-117-06-001 - ADOEO KTI.jpg"
  ],
@@ -33,6 +33,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M485B.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M485B-25V-Power-Supply/PINOUTS/M485B.pins.json"
  }
 }
